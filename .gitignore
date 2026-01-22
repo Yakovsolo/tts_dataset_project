@@ -1,0 +1,23 @@
+# Raw and generated data
+data/raw/
+data/mfa/corpus/
+data/mfa/aligned/
+data/mfa/logs/
+data/tts/fragments_wav/
+data/tts/qc/
+
+# Large media
+*.wav
+*.mp3
+*.flac
+*.TextGrid
+
+# Python cache / envs
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.DS_Store
